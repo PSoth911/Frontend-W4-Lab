@@ -1,0 +1,17 @@
+Main differences between HTML and JSX syntax
+
+HTML                                                
+ - A markup language (SGML derivative)
+ - Uses standard names (e.g., class, for)
+ - Not directly supported
+ - Optional for some elements (e.g., <p>)
+ - Not required for a valid document
+ - Uses <!-- ... -->
+
+JSX
+ - A syntactic extension of JavaScript
+ - Uses camelCase for consistency with JS (e.g., className, htmlFor) [1, 3]
+ - Uses curly braces {} to embed JS expressions/variables [1, 2]
+ - Mandatory for every element (e.g., <br /> or <img />) [1, 3]
+ - Requires a single top-level element (or Fragment <></>) [2, 3]
+ - Uses JavaScript-style /* ... */ within curly braces {/* ... */} [2, 3]
